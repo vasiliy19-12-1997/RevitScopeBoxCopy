@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Assembly>RevitScopeBoxCopy.dll</Assembly>
+    <AddInId>845D816B-F5C2-4D25-B54C-81257B475D28</AddInId>
+    <FullClassName>RevitScopeBoxCopy.CopyScopeBoxesCommand</FullClassName>
+    <Text>Копировать области видимости из связей</Text>
+    <Description>Копирует выбранные области видимости из загруженных связей Revit в текущий проект.</Description>
+    <VendorId>BIMT</VendorId>
+  </AddIn>
+</RevitAddIns>
